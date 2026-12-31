@@ -1,9 +1,12 @@
 ﻿{
-    "tag":  "v1.0.0",
-    "version":  "1.0.0",
-    "published_at":  "2026-12-30T22:47:55Z",
     "asset_name":  "Setup_OA_Stock_v1.0.0.exe",
-    "size_bytes":  39858829,
-    "sha256":  "bc2030e14986865541672d2b0b841c411114e30d6d43d7dd3622b3fe639a463a",
-    "repo":  "omaralaattia/OA-Stock-Updates"
+    "apk_asset_name":  "OA_Scanner.apk",
+    "version":  "1.0.0",
+    "repo":  "omaralaattia/OA-Stock-Updates",
+    "apk_sha256":  "ec19a4bd79f0f19df8bcc2485d0b91d17ee4e4eca5ea7b514a99274b2e4ce8dc",
+    "sha256":  "e60f7a91dd9d5513132a47b9b8e4a1d340af90b1e9e097c0f8a3c23c44f43730",
+    "published_at":  "2026-12-31T00:20:26Z",
+    "tag":  "v1.0.0",
+    "apk_size_bytes":  5247313,
+    "size_bytes":  44611669
 }

@@ -4,9 +4,10 @@ Official public release channel and binary update metadata for **OA Stock** by *
 
 - **Current Version:** `v1.0.0`
 - **Releases Page:** https://github.com/omaralaattia/OA-Stock-Updates/releases
+- **OA Scanner APK (latest):** https://github.com/omaralaattia/OA-Stock-Updates/releases/latest/download/OA_Scanner.apk
 - **Support:** OA Systems Technical Support
 
-> This repository hosts **release metadata and compiled installer binaries only**. No application source code is published here.
+> This repository hosts **release metadata and compiled installer/APK binaries only**. No application source code is published here.
 
 ---
 
