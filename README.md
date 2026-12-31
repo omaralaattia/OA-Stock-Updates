@@ -1,4 +1,4 @@
-﻿# OA Stock — Official Updates Channel
+# OA Stock — Official Updates Channel
 
 Official public release channel and binary update metadata for **OA Stock** by **OA Systems**.
 
